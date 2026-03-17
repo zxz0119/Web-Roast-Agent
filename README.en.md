@@ -11,13 +11,6 @@ Input any web URL, and the system extracts page content, runs multiple agents in
 
 ## Project Screenshots
 
-Put screenshots in `webapp/public/screenshots/` and replace by file name:
-
-- `01-home.png`: Home input
-- `02-generating.png`: Generation progress
-- `03-report.png`: Generated report
-- `04-history.png`: History center
-
 ![Home Input](./public/screenshots/01-home.png)
 ![Generating Progress](./public/screenshots/02-generating.png)
 ![Generated Report](./public/screenshots/03-report.png)

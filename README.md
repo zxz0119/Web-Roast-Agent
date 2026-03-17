@@ -10,13 +10,6 @@ English version: [README.en.md](./README.en.md)
 
 ## 项目截图
 
-把你的截图放到 `webapp/public/screenshots/` 目录，然后按下面文件名替换即可：
-
-- `01-home.png`：首页输入区
-- `02-generating.png`：生成中进度
-- `03-report.png`：生成结果
-- `04-history.png`：历史中心
-
 ![首页输入区](./public/screenshots/01-home.png)
 ![生成中进度](./public/screenshots/02-generating.png)
 ![生成结果](./public/screenshots/03-report.png)
