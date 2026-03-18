@@ -7,6 +7,7 @@
 面向“URL → 深度研报”场景的前端与 API 应用。输入任意网页链接后，系统会抓取网页正文并调用多 Agent 并发分析，最终输出结构化 Markdown 报告，并支持导出、历史沉淀与复用。
 
 English version: [README.en.md](./README.en.md)
+    [🌐 友情链接linuxdo](https://linux.do/) 
 
 ## 项目截图
 
